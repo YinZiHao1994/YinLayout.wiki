@@ -76,7 +76,6 @@ FlowLayout 与 CommonCheckableGroup类似，都可在 xml 中直接使用或在�
 ## FlipView
 轮播控件，类似{@link android.support.v4.view.ViewPager}，但实现更简单、并且可控制动画效果、动画时长。适用于简单的文字、图片等的轮播。
 
-## CheckableGroup 
-<span id="CheckableGroup"/>
-## LayoutByAdapterAble 
-<span id="LayoutByAdapterAble"/>
+## <span id="CheckableGroup"/>CheckableGroup</span>
+
+## LayoutByAdapterAble <span id="LayoutByAdapterAble"/>
