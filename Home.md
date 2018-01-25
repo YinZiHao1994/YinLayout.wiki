@@ -1,8 +1,8 @@
 # 使用指南
 
 ## CommonCheckableGroup
-多选或单选项的父布局，类似于{@link android.widget.RadioGroup}。
-直接子 `view` 需要实现{@link Checkable}接口或利用框架中的{@link CheckableTag}(事实上是一个实现了{@link Checkable}接口的{@link FrameLayout})包裹才能被监听选中状态。
+多选或单选项的父布局，类似于`{@link android.widget.RadioGroup}`。
+直接子 `view` 需要实现`{@link Checkable}`接口或利用框架中的`{@link CheckableTag}`(事实上是一个实现了`{@link Checkable}`接口的`{@link FrameLayout}`)包裹才能被监听选中状态。
 
 - 在 xml 中使用
 ```
@@ -77,7 +77,7 @@ xml 中设置 `multiple` 属性为 `ture` 则表示可多选。
 
 
 ## FlipView
-轮播控件，类似{@link android.support.v4.view.ViewPager}，但实现更简单、并且可控制动画效果、动画时长。适用于简单的文字、图片等的轮播。
+轮播控件，类似`{@link android.support.v4.view.ViewPager}`，但实现更简单、并且可控制动画效果、动画时长。适用于简单的文字、图片等的轮播。
 
 ![flip_view](https://github.com/YinZiHao1994/YinLayout/blob/master/app/src/main/res/drawable/flip_view.gif)
 
